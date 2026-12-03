@@ -4,10 +4,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // adult, picked from 20 candidates by a pairwise knockout scored on the
 // bounty's judge brief (product-review voice first, then real joke from a
 // recognisable truth, specific experience, store-review energy, tightness).
-// Runner-up, beaten in the final on the brief's second criterion (the
-// calendar line is a clever quip; the bin-day line is the more painfully
-// honest admission): "One star: adulthood promised freedom and delivered a
-// calendar full of appointments I made myself."
+// Runner-up, beaten in the final on the brief's second criterion (the sofa
+// line is a familiar picture of exhaustion; the bin-day line is the more
+// painfully honest admission): "One star: my idea of a wild night is
+// falling asleep on the sofa before nine, fully dressed, lights on."
 const LINE =
   "One star: the highlight of my week is bin day, and I now own strong opinions about bins.";
 
